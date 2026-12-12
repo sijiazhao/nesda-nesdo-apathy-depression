@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "NESDA / NESDO: apathy and depression (analysis code)"
+authors:
+  - family-names: Zhao
+    given-names: Sijia
+    affiliation: "Department of Experimental Psychology, University of Oxford"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Temporal sequence of apathy and depression: a longitudinal cohort study"
+  journal: "The British Journal of Psychiatry"
+  year: 2026
+  authors:
+    - family-names: Zhao
+      given-names: Sijia
+    - family-names: Paans
+      given-names: Nadine P. G.
+    - family-names: Rhebergen
+      given-names: Didi
+    - family-names: Oude Voshaar
+      given-names: Richard C.
+    - family-names: Giltay
+      given-names: Erik J.
+    - family-names: Penninx
+      given-names: Brenda W. J. H.
+    - family-names: Husain
+      given-names: Masud
